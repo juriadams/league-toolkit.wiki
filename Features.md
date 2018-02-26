@@ -1,8 +1,10 @@
 This is a list with all features of the LeagueToolkit.
 
-## Currently Available
+## Note
+- [X] <- Included features
+- [ ] <- Planned features
 
-# Profile
+## Profile
 
 - [X] Custom Rank (Tier/Division)
 - [X] Custom Ranked League Name
@@ -13,13 +15,13 @@ This is a list with all features of the LeagueToolkit.
 - [X] Custom Summoner Icon (Local only, if icon not owned)
 - [X] Custom Wins and Losses
 
-# Champ Select
+## Champ Select
 
 - [X] Automatically accept Queue
 - [ ] Automatically pick and ban Champion
 - [ ] Automatically write role in blind pick
 
-# Miscellaneous
+## Miscellaneous
 
 - [X] Restore original profile
 - [ ] Save settings in different profiles
